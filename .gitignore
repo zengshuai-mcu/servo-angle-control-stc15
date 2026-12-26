@@ -1,0 +1,18 @@
+# Keil generated outputs
+Objects/
+Listings/
+*.M51
+*.LST
+*.OBJ
+*.build_log.htm
+
+# Per-user IDE state
+*.uvgui.*
+*.workspace
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Local Proteus recovery files
+Project Backups/
