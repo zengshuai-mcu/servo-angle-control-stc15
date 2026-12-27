@@ -19,7 +19,8 @@
 在 Proteus 中打开 `新工程.pdsprj`。单片机时钟设置为 24 MHz，程序文件加载 `ServoAngle_SoftPWM.hex`。矩阵键盘数字键输入角度，`*` 清除输入，`#` 确认。
 
 ## **proteus原理图**
-<img width="1427" height="782" alt="image" src="https://github.com/user-attachments/assets/568f2737-4dcd-41e1-8905-73512b8b0c84" />
+<img width="2068" height="1169" alt="image" src="https://github.com/user-attachments/assets/1c2d18cd-b31c-4104-ba50-1dc631d0df90" />
+
                                                 矩阵键盘和LED1206功能映射
 <img width="856" height="355" alt="image" src="https://github.com/user-attachments/assets/3a799ed6-716f-4f38-ae76-ebeef457fd3f" />
 
